@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>For Mehi 🌸</title>
+    <style>
+        body {
+            background: #E6E6FA; /* lavender background */
+            font-family: "Segoe UI", sans-serif;
+            text-align: center;
+            padding: 40px;
+            overflow-x: hidden;
+        }
+
+        /* Floating hearts */
+        .hearts {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            overflow: hidden;
+            z-index: 1;
+        }
+
+        .heart {
+            position: absolute;
+            font-size: 24px;
+            animation: floatUp 6s linear infinite;
+            opacity: 0.8;
+        }
+
+        .heart:nth-child(1) { left: 10%; animation-delay: 0s; }
+        .heart:nth-child(2) { left: 30%; animation-delay: 2s; }
+        .heart:nth-child(3) { left: 50%; animation-delay: 1s; }
+        .heart:nth-child(4) { left: 70%; animation-delay: 3s; }
+
+        @keyframes floatUp {
+            0% { transform: translateY(100vh) scale(1); opacity: 0.8; }
+            50% { transform: translateY(50vh) scale(1.2); opacity: 1; }
+            100% { transform: translateY(-10vh) scale(1); opacity: 0; }
+        }
+
+        /* Card */
+        .card {
+            position: relative;
+            background: #ffffffcc; /* semi-transparent white */
+            padding: 30px;
+            border-radius: 25px;
+            box-shadow: 0 0 20px rgba(150, 123, 182, 0.3);
+            max-width: 450px;
+            margin: auto;
+            animation: fade 1.5s ease, floatCard 4s ease-in-out infinite;
+            z-index: 2;
+        }
+
+        @keyframes fade {
+            from { opacity: 0; transform: translateY(20px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        @keyframes floatCard {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-10px); }
+        }
+
+        h1 {
+            color: #9370DB; /* medium purple */
+        }
+
+        p {
+            font-size: 18px;
+            color: #555;
+            line-height: 1.5;
+        }
+
+        .flower {
+            font-size: 50px;
+            animation: float 2s ease-in-out infinite;
+        }
+
+        @keyframes float {
+            0%, 100% { transform: translateY(0); }
+            50% { transform: translateY(-15px); }
+        }
+
+        /* Button */
+        button {
+            background-color: #D8BFD8; /* thistle/lavender */
+            border: none;
+            padding: 12px 25px;
+            border-radius: 20px;
+            font-size: 16px;
+            color: white;
+            cursor: pointer;
+            margin-top: 20px;
+            transition: transform 0.2s, background-color 0.3s;
+        }
+
+        button:hover {
+            background-color: #BA55D3; /* darker lavender */
+            transform: scale(1.1);
+        }
+
+    </style>
+</head>
+<body>
+
+    <!-- Floating hearts -->
+    <div class="hearts">
+        <div class="heart">💖</div>
+        <div class="heart">💜</div>
+        <div class="heart">💗</div>
+        <div class="heart">💞</div>
+    </div>
+
+    <!-- Main card -->
+    <div class="card">
+        <div class="flower">🌸</div>
+        <h1>Hello, Mehi!</h1>
+        <p>
+            I made this little lavender-themed page just for you 🌿<br>
+            to add a touch of brightness and happiness to your day.
+        </p>
+        <p>
+            Hope it brings a smile to your face! ✨
+        </p>
+        <button onclick="alert('🌸 You’re amazing, Mehi! 💜')">Click me 💖</button>
+    </div>
+
+</body>
+</html>
